@@ -4,7 +4,7 @@ Henkilökohtainen ansioluettelo- ja portfoliosivusto, joka on toteutettu HTML5- 
 
 ## Julkaistu sivusto
 Sivustoa voi tarkastella selaimessa osoitteessa:  
-[https://github.io](https://github.io)
+[https://github.io](https://miksu01.github.io/CV/index.html)
 
 ## Sivuston rakenne
 Sivusto koostuu kymmenestä erillisestä HTML-sivusta ja yhteisestä tyylitiedostosta:
