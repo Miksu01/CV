@@ -101,3 +101,28 @@ form button {
 form button:hover {
     background-color: #0056b3;
 }
+
+@media (max-width: 768px) {
+    .navbar {
+        position: static;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        height: auto;
+        padding: 8px;
+    }
+
+    .navbar a {
+        float: none;
+        display: inline-block;
+        padding: 8px 12px;
+        font-size: 14px;
+    }
+
+    main {
+        margin-top: 20px;
+        margin-left: 12px;
+        margin-right: 12px;
+        padding: 20px;
+    }
+}
